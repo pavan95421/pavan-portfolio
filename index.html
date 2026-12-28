@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pavan | Portfolio</title>
+    <title>Sarnala Pavan | Python Full Stack Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- HEADER / HERO -->
 <header class="hero">
     <nav class="navbar">
         <h2 class="logo">Pavan</h2>
@@ -16,82 +15,102 @@
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
-
     <div class="hero-content">
         <h1>Hi, I'm <span>Pavan</span></h1>
-        <p>Full Stack Developer | Data Analyst</p>
+        <p>Python Full Stack Developer. Open to internships.</p>
         <a href="#contact" class="btn">Hire Me</a>
+        <a href="Sarnala_Pavan_Resume.pdf" class="btn btn-light" download>Download Resume</a>
     </div>
 </header>
 
-<!-- ABOUT -->
 <section id="about" class="section">
     <h2 class="section-title">About Me</h2>
     <div class="about-container">
-        <img src="pavan.jpeg" alt="Pavan">
-        <div>
+        <img src="pavan.jpeg" alt="Sarnala Pavan">
+        <div class="about-text">
             <h3>Sarnala Pavan</h3>
-            <p>
-                I am a passionate Computer Science Engineering student at
-                <b>Parul University</b>. I enjoy building modern websites and
-                working with data analytics tools.
-            </p>
-            <a href="https://www.linkedin.com/in/pavansarnala" target="_blank" class="btn-outline">
-                LinkedIn Profile
-            </a>
+            <p>I am a 4th year Computer Science Engineering student at <b>Parul University</b>. I build web applications with Python, Flask and MySQL, along with HTML, CSS and JavaScript on the frontend. I am looking for a Python Full Stack internship where I can work on real products and grow with an engineering team.</p>
+            <a href="https://www.linkedin.com/in/pavansarnala" target="_blank" rel="noopener" class="btn-outline">LinkedIn</a>
+            <a href="https://github.com/pavan95421" target="_blank" rel="noopener" class="btn-outline">GitHub</a>
         </div>
     </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills" class="section bg-light">
     <h2 class="section-title">My Skills</h2>
     <div class="skills-grid">
-        <div class="skill-card">C</div>
-        <div class="skill-card">HTML</div>
-        <div class="skill-card">CSS</div>
-        <div class="skill-card">JavaScript</div>
-        <div class="skill-card">Python</div>
-        <div class="skill-card">Java</div>
-        <div class="skill-card">SQL</div>
-        <div class="skill-card">Flask</div>
-        <div class="skill-card">Power BI</div>
+        <div class="skill-card"><h3>Languages</h3><p>Python, JavaScript, Java, C (basics)</p></div>
+        <div class="skill-card"><h3>Backend</h3><p>Flask, REST APIs, API design and testing</p></div>
+        <div class="skill-card"><h3>Frontend</h3><p>HTML, CSS, JavaScript</p></div>
+        <div class="skill-card"><h3>Databases</h3><p>MySQL, SQLite</p></div>
+        <div class="skill-card"><h3>Data and ML</h3><p>Pandas, NumPy, Scikit-learn, Matplotlib, Power BI</p></div>
+        <div class="skill-card"><h3>Tools and practices</h3><p>Git, GitHub, VS Code, OOP, debugging, SDLC</p></div>
     </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects" class="section">
     <h2 class="section-title">Projects</h2>
     <div class="projects-grid">
-        <div class="project-card">
-            <h3>Portfolio Website</h3>
-            <p>Responsive personal portfolio built using HTML & CSS.</p>
-        </div>
-        <div class="project-card">
+        <article class="project-card">
+            <h3>Blogify</h3>
+            <p>A full stack blog platform with user login, create, edit and delete for posts, search, filters, comments, user profiles and an admin dashboard.</p>
+            <p class="tech">Python, Flask, MySQL, HTML, CSS, JavaScript</p>
+        </article>
+        <article class="project-card">
+            <h3>ScriptStudio AI</h3>
+            <p>An AI writing app that generates movie stories, screenplays and scripts for Shorts and Reels using GPT-2, with NLP preprocessing and TF-IDF similarity.</p>
+            <p class="tech">Python, Flask, GPT-2, Hugging Face, NLTK, Scikit-learn, SQLite</p>
+        </article>
+        <article class="project-card">
             <h3>Loan Approval Prediction</h3>
-            <p>Developed a loan approval prediction model using Machine Learning and Data Analytics techniques to analyze customer data and improve decision-making.</p>
-        </div>
+            <p>A web app that takes applicant details and predicts loan approval in real time with a Random Forest model. Includes charts of model performance and feature importance.</p>
+            <p class="tech">Python, Flask, Scikit-learn, Pandas, NumPy, Matplotlib</p>
+        </article>
+        <article class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>This responsive personal portfolio.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+        </article>
     </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact" class="section bg-light">
+<section id="education" class="section bg-light">
+    <h2 class="section-title">Education and Certification</h2>
+    <ul class="education">
+        <li><b>B.Tech, Computer Science and Engineering</b><span>2023 to 2027, CGPA 6.57</span></li>
+        <li><b>Senior Secondary (12th)</b><span>2023, 89.9%</span></li>
+        <li><b>Secondary (10th)</b><span>2021, 100%</span></li>
+        <li><b>Python Essentials 1</b><span>Cisco Networking Academy, June 2024</span></li>
+    </ul>
+</section>
+
+<section id="contact" class="section">
     <h2 class="section-title">Contact Me</h2>
-    <form class="contact-form">
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Your Email" required>
-        <textarea placeholder="Your Message" maxlength="200"></textarea>
-        <button type="submit" class="btn">Send Message</button>
+    <p class="contact-info"><a href="mailto:pavansarnala8@gmail.com">pavansarnala8@gmail.com</a><br>Vadodara, Gujarat, India</p>
+    <form class="contact-form" id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" aria-label="Your name" required>
+        <input type="email" id="email" placeholder="Your Email" aria-label="Your email" required>
+        <textarea id="message" rows="5" placeholder="Your Message" aria-label="Your message" maxlength="500" required></textarea>
+        <button type="submit" class="btn">Open in Email App</button>
     </form>
 </section>
 
-<!-- FOOTER -->
 <footer>
-    <p>© 2026 Pavan | All Rights Reserved</p>
+    <p>© 2026 Sarnala Pavan | All Rights Reserved</p>
 </footer>
 
+<script>
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    const value = id => document.getElementById(id).value;
+    const subject = encodeURIComponent('Portfolio message from ' + value('name'));
+    const body = encodeURIComponent(value('message') + '\n\nReply to: ' + value('email'));
+    window.location.href = `mailto:pavansarnala8@gmail.com?subject=${subject}&body=${body}`;
+});
+</script>
 </body>
 </html>
